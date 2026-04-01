@@ -1,0 +1,23 @@
+public class Main {
+    public static void main(String[] args) {
+        Abiy a1 = new Abiy("Software Engineering", 2026, "Second-S");
+
+        System.out.println(a1.Deptname);
+        a1.show();
+    }
+}
+public class Abiy {
+    String Deptname;
+    int academicYear;
+    String semester;
+
+    Abiy(String Deptname, int academicYear, String semester){
+        this.Deptname = Deptname;
+        this.academicYear = academicYear;
+        this.semester = semester;
+    }
+
+    void show(){
+        System.out.println(Deptname + " show!");
+    }
+}
